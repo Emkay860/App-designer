@@ -1,0 +1,6 @@
+{
+  "name": "React Native UI Designer",
+  "description": "An interactive, drag-and-drop mobile UI visual designer for React Native & Expo. Create layouts, customize styles, define state interactions, and export production-ready code with StyleSheet or Tailwind.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
